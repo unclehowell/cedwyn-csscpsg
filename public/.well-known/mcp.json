@@ -1,0 +1,20 @@
+{
+  "name": "grammar-house",
+  "route": "/csscpsg/",
+  "design_lock": {
+    "landing": "dartboard, gauges and bar graphs only",
+    "surface_text": "gauge and bar labels and numbers only; no paragraphs, headings, hints or footer text on the landing",
+    "detail": "text only inside a modal opened by selecting a gauge, dartboard segment, bar or stack segment; chronology text only inside its modal",
+    "change_rule": "do not change this locked design without prompting the owner to be sure first"
+  },
+  "data": {
+    "chronology": "data/chronology.json",
+    "slice": "data/csscpsg-slice.json",
+    "counts_as_of": "2026-12-18",
+    "items": 188,
+    "red": 40,
+    "breaks": 49,
+    "per_rule": {"S1": 4, "S2": 3, "S3": 5, "S4": 3, "S5": 21, "S6": 13},
+    "source_pending": 5
+  }
+}
